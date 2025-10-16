@@ -1,0 +1,70 @@
+body {
+  background: linear-gradient(to bottom right, #e0f7fa, #fce4ec);
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+  color: #37474f;
+}
+
+header {
+  margin-top: 30px;
+}
+
+h1 {
+  color: #1976d2;
+  animation: pop 1s ease-in-out infinite alternate;
+}
+
+.game-container {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 20px;
+  border: 3px solid #b3e5fc;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+#box {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: #ffb6c1;
+  border-radius: 15px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(255, 182, 193, 0.5);
+  transition: transform 0.1s;
+  display: none; /* ซ่อนกล่องจนกว่าจะกด Start */
+}
+
+#box:active {
+  transform: scale(0.9);
+}
+
+.controls {
+  margin-top: 15px;
+}
+
+button {
+  background-color: #81d4fa;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #4fc3f7;
+}
+
+footer {
+  margin-top: 25px;
+}
+
+@keyframes pop {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}

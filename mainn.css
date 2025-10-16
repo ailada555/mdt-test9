@@ -1,0 +1,101 @@
+body {
+  font-family: "Prompt", sans-serif;
+  background-color: #fff8f0;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  background-color: #ffb84d;
+  padding: 20px;
+  border-bottom: 5px solid #e69500;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+/* ส่วนรูปภาพ */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 30px;
+}
+
+.image-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.image-box img {
+  width: 150px;
+  height: auto;
+  border: 4px solid #ff9f1a;
+  border-radius: 10px;
+  padding: 5px;
+  background-color: #fff;
+}
+
+/* จัด Ingredients + Instructions ให้อยู่ข้างกัน */
+.recipe-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 30px;
+}
+
+/* กล่องส่วน Ingredients */
+.content-box {
+  flex: 1;
+  background-color: #fff3d6;
+  padding: 20px;
+  border: 2px solid #ffd480;
+  border-radius: 10px;
+}
+
+/* กล่องส่วน Instructions */
+.instructions-box {
+  flex: 1;
+  background-color: #fffaf0;
+  padding: 20px;
+  border: 2px solid #ffe199;
+  border-radius: 10px;
+}
+
+h2 {
+  text-align: center;
+}
+
+ul, ol {
+  line-height: 1.8;
+  margin-left: 20px;
+}
+
+.source {
+  text-align: center;
+  margin-top: 10px;
+}
+
+a {
+  color: #d17f00;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #ffe699;
+  border-top: 5px solid #e6b800;
+  margin-top: 30px;
+}
